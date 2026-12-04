@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="ta">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tamizh Velan Thozhan | Tamil Voice Assistant for Agriculture</title>
+    <meta name="description" content="Tamizh Velan Thozhan is a Tamil voice assistant for farmers. Get instant agricultural advice, crop guidance, weather updates, pest control tips and market prices in your native language." />
+    <meta name="author" content="Tamizh Velan Thozhan" />
+    <meta name="keywords" content="Tamizh Velan Thozhan, Tamil agriculture, voice assistant, farming AI, crop guidance, வேளாண்மை, தமிழ் உதவியாளர்" />
+
+    <meta property="og:title" content="Tamizh Velan Thozhan | Tamil Voice Assistant for Agriculture" />
+    <meta property="og:description" content="A voice-first agriculture support platform for Tamil-speaking farmers: crop guidance, weather, pest control, market prices and government schemes." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="min-h-screen bg-background">
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+      <!-- Background Image -->
+      <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url(assets/agricultural-hero.jpg)">
+        <div class="absolute inset-0 bg-gradient-to-r from-background/90 to-background/60"></div>
+      </div>
+
+      <!-- Content -->
+      <div class="relative z-10 container mx-auto px-4 py-20">
+        <div class="max-w-4xl mx-auto text-center space-y-8">
+          <div class="space-y-4">
+            <h1 class="text-4xl md:text-6xl font-bold text-foreground leading-tight">
+              <span class="text-agricultural-green">தமிழ் குரல்</span> உதவியுடன்
+              <br />
+              <span class="bg-gradient-agricultural bg-clip-text text-transparent">
+                விவசாயத்தை மேம்படுத்துங்கள்
+              </span>
+            </h1>
+            <p class="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+              உங்கள் தாய்மொழியில் நவீன வேளாண் தொழில்நுட்பம். குரல் வழியாக பயிர் தேர்வு,
+              மண் ஆரோக்கியம், பூச்சி கட்டுப்பாடு குறித்த உடனடி ஆலோசனை பெறுங்கள்.
+            </p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <button type="button" data-scroll-to="voice-demo" data-start-voice class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium ring-offset-background focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-11 bg-agricultural-green hover:bg-agricultural-green/90 text-white px-8 py-6 text-lg rounded-full shadow-lg hover:shadow-xl transition-all duration-300">
+              <svg class="w-5 h-5 mr-2" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" x2="12" y1="19" y2="22"></line></svg>
+              குரல் உதவியாளரைத் தொடங்குங்கள்
+            </button>
+            <button type="button" data-scroll-to="prototype" class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium ring-offset-background focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 border bg-background h-11 border-agricultural-green text-agricultural-green hover:bg-agricultural-green hover:text-white px-8 py-6 text-lg rounded-full transition-all duration-300">
+              மேலும் அறிக
+            </button>
+          </div>
+
+          <!-- Stats -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pt-12">
+            <div class="text-center space-y-2">
+              <div class="w-16 h-16 bg-agricultural-light-green rounded-full flex items-center justify-center mx-auto animate-float">
+                <svg class="w-8 h-8 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </div>
+              <div class="text-3xl font-bold text-foreground">10,000+</div>
+              <div class="text-muted-foreground">விவசாயிகள் பயன்படுத்துகின்றனர்</div>
+            </div>
+            <div class="text-center space-y-2">
+              <div class="w-16 h-16 bg-agricultural-light-green rounded-full flex items-center justify-center mx-auto animate-float" style="animation-delay: 1s">
+                <svg class="w-8 h-8 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path></svg>
+              </div>
+              <div class="text-3xl font-bold text-foreground">95%</div>
+              <div class="text-muted-foreground">துல்லியமான பதில்கள்</div>
+            </div>
+            <div class="text-center space-y-2">
+              <div class="w-16 h-16 bg-agricultural-light-green rounded-full flex items-center justify-center mx-auto animate-float" style="animation-delay: 2s">
+                <svg class="w-8 h-8 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" x2="12" y1="19" y2="22"></line></svg>
+              </div>
+              <div class="text-3xl font-bold text-foreground">24/7</div>
+              <div class="text-muted-foreground">குரல் ஆதரவு</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="prototype" class="py-20 bg-gradient-to-br from-agricultural-light-green/10 to-background">
+      <div class="container mx-auto px-4">
+        <div class="text-center max-w-4xl mx-auto mb-16 space-y-4">
+          <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-primary/80 bg-agricultural-green text-white mb-4">
+            முழுமையான செயல்முறை மாதிரி
+          </div>
+          <h2 class="text-3xl md:text-4xl font-bold text-foreground">
+            <span class="text-agricultural-green">AI-Driven Tamil Voice Support</span> for Agriculture
+          </h2>
+          <p class="text-xl text-muted-foreground leading-relaxed">
+            நவீன செயற்கை நுண்ணறிவு தொழில்நுட்பத்துடன் கூடிய முழுமையான தமிழ் குரல் வேளாண் உதவியாளர்
+          </p>
+        </div>
+
+        <!-- Interactive Demo Tabs -->
+        <div class="max-w-6xl mx-auto mb-16">
+          <div data-tabs class="space-y-8">
+            <div role="tablist" class="h-10 items-center justify-center rounded-md p-1 text-muted-foreground grid w-full grid-cols-4 bg-background/50 border border-agricultural-green/20">
+              <button type="button" role="tab" data-tab="voice" aria-selected="true" data-state="active" class="justify-center whitespace-nowrap rounded-sm px-3 py-1.5 text-sm font-medium ring-offset-background transition-all data-[state=active]:bg-background data-[state=active]:text-foreground data-[state=active]:shadow-xs focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 flex items-center gap-2"><svg class="w-4 h-4" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" x2="12" y1="19" y2="22"></line></svg> குரல் உதவியாளர்</button>
+              <button type="button" role="tab" data-tab="crop" aria-selected="false" data-state="inactive" class="justify-center whitespace-nowrap rounded-sm px-3 py-1.5 text-sm font-medium ring-offset-background transition-all data-[state=active]:bg-background data-[state=active]:text-foreground data-[state=active]:shadow-xs focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 flex items-center gap-2"><svg class="w-4 h-4" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path></svg> பயிர் பரிந்துரை</button>
+              <button type="button" role="tab" data-tab="weather" aria-selected="false" data-state="inactive" class="justify-center whitespace-nowrap rounded-sm px-3 py-1.5 text-sm font-medium ring-offset-background transition-all data-[state=active]:bg-background data-[state=active]:text-foreground data-[state=active]:shadow-xs focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 flex items-center gap-2"><svg class="w-4 h-4" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path></svg> வானிலை</button>
+              <button type="button" role="tab" data-tab="market" aria-selected="false" data-state="inactive" class="justify-center whitespace-nowrap rounded-sm px-3 py-1.5 text-sm font-medium ring-offset-background transition-all data-[state=active]:bg-background data-[state=active]:text-foreground data-[state=active]:shadow-xs focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 flex items-center gap-2"><svg class="w-4 h-4" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg> சந்தை விலை</button>
+            </div>
+
+            <div role="tabpanel" data-tab-panel="voice" data-state="active"  class="mt-2 ring-offset-background focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 space-y-4">
+              <h3 class="text-2xl font-semibold text-center text-foreground mb-6">தமிழ் குரல் உதவியாளர் - நேரடி செயல்முறை</h3>
+              <div class="max-w-2xl mx-auto"><div data-voice></div></div></div>
+            <div role="tabpanel" data-tab-panel="crop" data-state="inactive" hidden class="mt-2 ring-offset-background focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 space-y-4">
+              <h3 class="text-2xl font-semibold text-center text-foreground mb-6">புத்திசாலி பயிர் பரிந்துரை அமைப்பு</h3>
+              <div class="max-w-4xl mx-auto"><div data-crop></div></div></div>
+            <div role="tabpanel" data-tab-panel="weather" data-state="inactive" hidden class="mt-2 ring-offset-background focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 space-y-4">
+              <h3 class="text-2xl font-semibold text-center text-foreground mb-6">உண்மை நேர வானிலை மற்றும் வேளாண் ஆலோசனை</h3>
+              <div class="max-w-2xl mx-auto"><div data-weather></div></div></div>
+            <div role="tabpanel" data-tab-panel="market" data-state="inactive" hidden class="mt-2 ring-offset-background focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 space-y-4">
+              <h3 class="text-2xl font-semibold text-center text-foreground mb-6">நேரடி சந்தை விலை கண்காணிப்பு</h3>
+              <div class="max-w-3xl mx-auto"><div data-market></div></div></div>
+          </div>
+        </div>
+
+        <!-- Feature Grid -->
+        <div class="max-w-6xl mx-auto mb-16">
+          <h3 class="text-2xl font-semibold text-center text-foreground mb-8">முக்கிய அம்சங்கள் மற்றும் திறன்கள்</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-background/50 border-agricultural-green/20 hover:border-agricultural-green/40 transition-all hover:shadow-lg">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <div class="w-12 h-12 bg-agricultural-light-green rounded-lg flex items-center justify-center">
+                    <svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" x2="12" y1="19" y2="22"></line></svg>
+                  </div>
+                  <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-secondary/80 bg-green-100 text-green-700 text-xs">செயல்பாட்டில்</div>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-foreground mb-2">தமிழ் குரல் அடையாளம்</h4>
+                  <p class="text-sm text-muted-foreground">நவீன AI தொழில்நுட்பத்துடன் தமிழ் மொழியில் குரல் அடையாளம் கண்டறிதல்</p>
+                </div>
+              </div>
+            </div>
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-background/50 border-agricultural-green/20 hover:border-agricultural-green/40 transition-all hover:shadow-lg">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <div class="w-12 h-12 bg-agricultural-light-green rounded-lg flex items-center justify-center">
+                    <svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"></path><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"></path><path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"></path><path d="M17.599 6.5a3 3 0 0 0 .399-1.375"></path><path d="M6.003 5.125A3 3 0 0 0 6.401 6.5"></path><path d="M3.477 10.896a4 4 0 0 1 .585-.396"></path><path d="M19.938 10.5a4 4 0 0 1 .585.396"></path><path d="M6 18a4 4 0 0 1-1.967-.516"></path><path d="M19.967 17.484A4 4 0 0 1 18 18"></path></svg>
+                  </div>
+                  <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-secondary/80 bg-green-100 text-green-700 text-xs">செயல்பாட்டில்</div>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-foreground mb-2">புத்திசாலி பதில்கள்</h4>
+                  <p class="text-sm text-muted-foreground">இயற்கை மொழி செயலாக்கத்துடன் துல்லியமான வேளாண் ஆலோசனைகள்</p>
+                </div>
+              </div>
+            </div>
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-background/50 border-agricultural-green/20 hover:border-agricultural-green/40 transition-all hover:shadow-lg">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <div class="w-12 h-12 bg-agricultural-light-green rounded-lg flex items-center justify-center">
+                    <svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path></svg>
+                  </div>
+                  <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-secondary/80 bg-green-100 text-green-700 text-xs">செயல்பாட்டில்</div>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-foreground mb-2">வானிலை ஒருங்கிணைப்பு</h4>
+                  <p class="text-sm text-muted-foreground">உண்மை நேர வானிலை தரவு மற்றும் வேளாண் பரிந்துரைகள்</p>
+                </div>
+              </div>
+            </div>
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-background/50 border-agricultural-green/20 hover:border-agricultural-green/40 transition-all hover:shadow-lg">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <div class="w-12 h-12 bg-agricultural-light-green rounded-lg flex items-center justify-center">
+                    <svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>
+                  </div>
+                  <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-secondary/80 bg-green-100 text-green-700 text-xs">செயல்பாட்டில்</div>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-foreground mb-2">சந்தை விலை கண்காணிப்பு</h4>
+                  <p class="text-sm text-muted-foreground">நேரடி சந்தை விலைகள் மற்றும் வர்த்தக ஆலோசனைகள்</p>
+                </div>
+              </div>
+            </div>
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-background/50 border-agricultural-green/20 hover:border-agricultural-green/40 transition-all hover:shadow-lg">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <div class="w-12 h-12 bg-agricultural-light-green rounded-lg flex items-center justify-center">
+                    <svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path></svg>
+                  </div>
+                  <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-secondary/80 bg-green-100 text-green-700 text-xs">செயல்பாட்டில்</div>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-foreground mb-2">பயிர் பரிந்துரை</h4>
+                  <p class="text-sm text-muted-foreground">மண் மற்றும் பருவ நிலை அடிப்படையில் பயிர் தேர்வு ஆலோசனை</p>
+                </div>
+              </div>
+            </div>
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-background/50 border-agricultural-green/20 hover:border-agricultural-green/40 transition-all hover:shadow-lg">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <div class="w-12 h-12 bg-agricultural-light-green rounded-lg flex items-center justify-center">
+                    <svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect><path d="M12 18h.01"></path></svg>
+                  </div>
+                  <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-secondary/80 bg-green-100 text-green-700 text-xs">செயல்பாட்டில்</div>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-foreground mb-2">மொபைல் நட்பு</h4>
+                  <p class="text-sm text-muted-foreground">எல்லா சாதனங்களிலும் செயல்படும் வகையில் வடிவமைக்கப்பட்டது</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Technical Specifications -->
+        <div class="max-w-4xl mx-auto">
+          <h3 class="text-2xl font-semibold text-center text-foreground mb-8">தொழில்நுட்ப விவரங்கள்</h3>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-background/50 border-agricultural-green/20">
+              <h4 class="font-semibold text-agricultural-green mb-4">குரல் தொழில்நுட்பம்</h4>
+              <ul class="space-y-2">
+                <li class="flex items-center gap-2 text-sm text-muted-foreground"><div class="w-2 h-2 bg-agricultural-green rounded-full"></div>Web Speech API ஆதரவு</li>
+                <li class="flex items-center gap-2 text-sm text-muted-foreground"><div class="w-2 h-2 bg-agricultural-green rounded-full"></div>தமிழ் (ta-IN) மொழி அடையாளம்</li>
+                <li class="flex items-center gap-2 text-sm text-muted-foreground"><div class="w-2 h-2 bg-agricultural-green rounded-full"></div>உண்மை நேர குரல் செயலாக்கம்</li>
+                <li class="flex items-center gap-2 text-sm text-muted-foreground"><div class="w-2 h-2 bg-agricultural-green rounded-full"></div>சத்தம் குறைப்பு அம்சம்</li>
+              </ul>
+            </div>
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-background/50 border-agricultural-green/20">
+              <h4 class="font-semibold text-agricultural-green mb-4">AI திறன்கள்</h4>
+              <ul class="space-y-2">
+                <li class="flex items-center gap-2 text-sm text-muted-foreground"><div class="w-2 h-2 bg-agricultural-green rounded-full"></div>இயற்கை மொழி புரிதல்</li>
+                <li class="flex items-center gap-2 text-sm text-muted-foreground"><div class="w-2 h-2 bg-agricultural-green rounded-full"></div>சூழல் அடிப்படையில் பதில்கள்</li>
+                <li class="flex items-center gap-2 text-sm text-muted-foreground"><div class="w-2 h-2 bg-agricultural-green rounded-full"></div>பல மொழி ஆதரவு</li>
+                <li class="flex items-center gap-2 text-sm text-muted-foreground"><div class="w-2 h-2 bg-agricultural-green rounded-full"></div>கற்றல் திறன்</li>
+              </ul>
+            </div>
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-background/50 border-agricultural-green/20">
+              <h4 class="font-semibold text-agricultural-green mb-4">தரவு ஒருங்கிணைப்பு</h4>
+              <ul class="space-y-2">
+                <li class="flex items-center gap-2 text-sm text-muted-foreground"><div class="w-2 h-2 bg-agricultural-green rounded-full"></div>வானிலை API</li>
+                <li class="flex items-center gap-2 text-sm text-muted-foreground"><div class="w-2 h-2 bg-agricultural-green rounded-full"></div>சந்தை விலை API</li>
+                <li class="flex items-center gap-2 text-sm text-muted-foreground"><div class="w-2 h-2 bg-agricultural-green rounded-full"></div>அரசு திட்ட தரவு</li>
+                <li class="flex items-center gap-2 text-sm text-muted-foreground"><div class="w-2 h-2 bg-agricultural-green rounded-full"></div>வேளாண் ஆராய்ச்சி தரவு</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Impact Statistics -->
+        <div class="max-w-4xl mx-auto mt-16">
+          <div class="rounded-lg border text-card-foreground shadow-xs p-8 bg-gradient-to-r from-agricultural-green/10 to-agricultural-light-green/20 border-agricultural-green/20">
+            <div class="text-center space-y-6">
+              <h3 class="text-2xl font-semibold text-foreground">எதிர்பார்க்கப்படும் தாக்கம்</h3>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="space-y-2"><div class="text-3xl font-bold text-agricultural-green">95%</div><div class="text-sm text-muted-foreground">மொழி அணுகல் மேம்பாடு</div></div>
+                <div class="space-y-2"><div class="text-3xl font-bold text-agricultural-green">60%</div><div class="text-sm text-muted-foreground">விளைச்சல் அதிகரிப்பு</div></div>
+                <div class="space-y-2"><div class="text-3xl font-bold text-agricultural-green">10L+</div><div class="text-sm text-muted-foreground">பயனடையும் விவசாயிகள்</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-gradient-to-br from-agricultural-light-green/20 to-background">
+      <div class="container mx-auto px-4">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+          <h2 class="text-3xl md:text-4xl font-bold text-foreground">
+            முழுமையான <span class="text-agricultural-green">வேளாண் தீர்வுகள்</span>
+          </h2>
+          <p class="text-xl text-muted-foreground leading-relaxed">
+            ஒரே இடத்தில் அனைத்து வேளாண் தேவைகளுக்கும் தீர்வு.
+            உங்கள் குரலே போதும், எங்கள் AI உதவியாளர் தயார்!
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <div class="rounded-lg text-card-foreground shadow-xs p-6 bg-card/50 backdrop-blur-xs border border-border/50 hover:border-agricultural-green/30 transition-all duration-300 hover:shadow-lg hover:-translate-y-1 animate-float">
+            <div class="space-y-3">
+              <div class="w-12 h-12 bg-agricultural-light-green rounded-lg flex items-center justify-center">
+                <svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M7 20h10"></path><path d="M10 20c5.5-2.5.8-6.4 3-10"></path><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"></path><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"></path></svg>
+              </div>
+              <h3 class="font-semibold text-lg text-foreground">பயிர் தேர்வு ஆலோசனை</h3>
+              <p class="text-muted-foreground text-sm leading-relaxed">உங்கள் மண், காலநிலை மற்றும் நீர் வசதிக்கு ஏற்ற சிறந்த பயிர்களைத் தேர்ந்தெடுக்க உதவுகிறது.</p>
+            </div>
+          </div>
+          <div class="rounded-lg text-card-foreground shadow-xs p-6 bg-card/50 backdrop-blur-xs border border-border/50 hover:border-agricultural-green/30 transition-all duration-300 hover:shadow-lg hover:-translate-y-1 animate-float">
+            <div class="space-y-3">
+              <div class="w-12 h-12 bg-agricultural-light-green rounded-lg flex items-center justify-center">
+                <svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"></path><path d="M16 14v6"></path><path d="M8 14v6"></path><path d="M12 16v6"></path></svg>
+              </div>
+              <h3 class="font-semibold text-lg text-foreground">வானிலை முன்னறிவிப்பு</h3>
+              <p class="text-muted-foreground text-sm leading-relaxed">நம்பகமான வானிலை தகவல்களுடன் பாசன அட்டவணையைத் திட்டமிடுங்கள்.</p>
+            </div>
+          </div>
+          <div class="rounded-lg text-card-foreground shadow-xs p-6 bg-card/50 backdrop-blur-xs border border-border/50 hover:border-agricultural-green/30 transition-all duration-300 hover:shadow-lg hover:-translate-y-1 animate-float">
+            <div class="space-y-3">
+              <div class="w-12 h-12 bg-agricultural-light-green rounded-lg flex items-center justify-center">
+                <svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="m8 2 1.88 1.88"></path><path d="M14.12 3.88 16 2"></path><path d="M9 7.13v-1a3.003 3.003 0 1 1 6 0v1"></path><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6"></path><path d="M12 20v-9"></path><path d="M6.53 9C4.6 8.8 3 7.1 3 5"></path><path d="M6 13H2"></path><path d="M3 21c0-2.1 1.7-3.9 3.8-4"></path><path d="M20.97 5c0 2.1-1.6 3.8-3.5 4"></path><path d="M22 13h-4"></path><path d="M17.2 17c2.1.1 3.8 1.9 3.8 4"></path></svg>
+              </div>
+              <h3 class="font-semibold text-lg text-foreground">பூச்சி கட்டுப்பாடு</h3>
+              <p class="text-muted-foreground text-sm leading-relaxed">பூச்சிகள் மற்றும் நோய்களை அடையாளம் கண்டு சரியான தீர்வுகளைப் பெறுங்கள்.</p>
+            </div>
+          </div>
+          <div class="rounded-lg text-card-foreground shadow-xs p-6 bg-card/50 backdrop-blur-xs border border-border/50 hover:border-agricultural-green/30 transition-all duration-300 hover:shadow-lg hover:-translate-y-1 animate-float">
+            <div class="space-y-3">
+              <div class="w-12 h-12 bg-agricultural-light-green rounded-lg flex items-center justify-center">
+                <svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><line x1="12" x2="12" y1="2" y2="22"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+              </div>
+              <h3 class="font-semibold text-lg text-foreground">சந்தை விலை தகவல்</h3>
+              <p class="text-muted-foreground text-sm leading-relaxed">உங்கள் பயிர்களுக்கான சமீபத்திய சந்தை விலைகளை அறிந்து லாபம் அதிகரிக்குங்கள்.</p>
+            </div>
+          </div>
+          <div class="rounded-lg text-card-foreground shadow-xs p-6 bg-card/50 backdrop-blur-xs border border-border/50 hover:border-agricultural-green/30 transition-all duration-300 hover:shadow-lg hover:-translate-y-1 animate-float">
+            <div class="space-y-3">
+              <div class="w-12 h-12 bg-agricultural-light-green rounded-lg flex items-center justify-center">
+                <svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg>
+              </div>
+              <h3 class="font-semibold text-lg text-foreground">அரசு திட்டங்கள்</h3>
+              <p class="text-muted-foreground text-sm leading-relaxed">விவசாயிகளுக்கான அரசு திட்டங்கள் மற்றும் மானியங்கள் பற்றிய தகவல்கள்.</p>
+            </div>
+          </div>
+          <div class="rounded-lg text-card-foreground shadow-xs p-6 bg-card/50 backdrop-blur-xs border border-border/50 hover:border-agricultural-green/30 transition-all duration-300 hover:shadow-lg hover:-translate-y-1 animate-float">
+            <div class="space-y-3">
+              <div class="w-12 h-12 bg-agricultural-light-green rounded-lg flex items-center justify-center">
+                <svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <h3 class="font-semibold text-lg text-foreground">நிபுணர் ஆலோசனை</h3>
+              <p class="text-muted-foreground text-sm leading-relaxed">அவசரகால சந்தர்ப்பங்களில் வேளாண் நிபுணர்களுடன் நேரடித் தொடர்பு.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="voice-demo" class="py-20 bg-background">
+      <div class="container mx-auto px-4">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+          <h2 class="text-3xl md:text-4xl font-bold text-foreground">
+            <span class="text-agricultural-green">குரல் உதவியாளரை</span> முயற்சி செய்யுங்கள்
+          </h2>
+          <p class="text-xl text-muted-foreground leading-relaxed">
+            உங்கள் மைக்ரோஃபோனைப் பயன்படுத்தி நேரடியாக தமிழில் கேள்விகளைக் கேளுங்கள்
+          </p>
+        </div>
+
+        <div class="max-w-4xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+          <!-- Voice Assistant Interface -->
+          <div class="space-y-6">
+            <div data-voice data-main-voice></div>
+
+            <div class="rounded-lg border text-card-foreground shadow-xs p-4 bg-card/50">
+              <h3 class="font-semibold mb-3 text-foreground">மாதிரி கேள்விகள்:</h3>
+              <div class="space-y-2">
+                <div role="button" tabindex="0" data-question="என் தக்காளி பயிரில் இலைகள் மஞ்சளாகுது, என்ன செய்யலாம்?" class="inline-flex items-center rounded-full border font-semibold focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 text-xs p-2 bg-agricultural-light-green/30 text-agricultural-green border-agricultural-green/20 hover:bg-agricultural-light-green/50 cursor-pointer transition-colors">என் தக்காளி பயிரில் இலைகள் மஞ்சளாகுது, என்ன செய்யலாம்?</div>
+                <div role="button" tabindex="0" data-question="இன்றைய வானிலை எப்படி உள்ளது?" class="inline-flex items-center rounded-full border font-semibold focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 text-xs p-2 bg-agricultural-light-green/30 text-agricultural-green border-agricultural-green/20 hover:bg-agricultural-light-green/50 cursor-pointer transition-colors">இன்றைய வானிலை எப்படி உள்ளது?</div>
+                <div role="button" tabindex="0" data-question="நெல் விதைப்புக்கு நல்ல நேரம் எது?" class="inline-flex items-center rounded-full border font-semibold focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 text-xs p-2 bg-agricultural-light-green/30 text-agricultural-green border-agricultural-green/20 hover:bg-agricultural-light-green/50 cursor-pointer transition-colors">நெல் விதைப்புக்கு நல்ல நேரம் எது?</div>
+                <div role="button" tabindex="0" data-question="சந்தையில் வெங்காயம் விலை என்ன?" class="inline-flex items-center rounded-full border font-semibold focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 text-xs p-2 bg-agricultural-light-green/30 text-agricultural-green border-agricultural-green/20 hover:bg-agricultural-light-green/50 cursor-pointer transition-colors">சந்தையில் வெங்காயம் விலை என்ன?</div>
+                <div role="button" tabindex="0" data-question="மண் பரிசோதனை எப்படி செய்யலாம்?" class="inline-flex items-center rounded-full border font-semibold focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 text-xs p-2 bg-agricultural-light-green/30 text-agricultural-green border-agricultural-green/20 hover:bg-agricultural-light-green/50 cursor-pointer transition-colors">மண் பரிசோதனை எப்படி செய்யலாம்?</div>
+                <div role="button" tabindex="0" data-question="கரும்பு சாகுபடிக்கு எந்த மண் சிறந்தது?" class="inline-flex items-center rounded-full border font-semibold focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 text-xs p-2 bg-agricultural-light-green/30 text-agricultural-green border-agricultural-green/20 hover:bg-agricultural-light-green/50 cursor-pointer transition-colors">கரும்பு சாகுபடிக்கு எந்த மண் சிறந்தது?</div>
+                <div role="button" tabindex="0" data-question="கத்திரிக்காய் பயிரில் பூச்சி தாக்குதல் தடுக்க என்ன செய்யலாம்?" class="inline-flex items-center rounded-full border font-semibold focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 text-xs p-2 bg-agricultural-light-green/30 text-agricultural-green border-agricultural-green/20 hover:bg-agricultural-light-green/50 cursor-pointer transition-colors">கத்திரிக்காய் பயிரில் பூச்சி தாக்குதல் தடுக்க என்ன செய்யலாம்?</div>
+                <div role="button" tabindex="0" data-question="நெல் அறுவடைக்கு எந்த கருவிகள் தேவை?" class="inline-flex items-center rounded-full border font-semibold focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 text-xs p-2 bg-agricultural-light-green/30 text-agricultural-green border-agricultural-green/20 hover:bg-agricultural-light-green/50 cursor-pointer transition-colors">நெல் அறுவடைக்கு எந்த கருவிகள் தேவை?</div>
+                <div role="button" tabindex="0" data-question="பருவ மழை எப்போது தொடங்கும்?" class="inline-flex items-center rounded-full border font-semibold focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 text-xs p-2 bg-agricultural-light-green/30 text-agricultural-green border-agricultural-green/20 hover:bg-agricultural-light-green/50 cursor-pointer transition-colors">பருவ மழை எப்போது தொடங்கும்?</div>
+                <div role="button" tabindex="0" data-question="விவசாய கடன் பெற என்ன ஆவணங்கள் தேவை?" class="inline-flex items-center rounded-full border font-semibold focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 text-xs p-2 bg-agricultural-light-green/30 text-agricultural-green border-agricultural-green/20 hover:bg-agricultural-light-green/50 cursor-pointer transition-colors">விவசாய கடன் பெற என்ன ஆவணங்கள் தேவை?</div>
+                <div role="button" tabindex="0" data-question="இயற்கை உரம் தயாரிக்கும் முறை சொல்லுங்கள்" class="inline-flex items-center rounded-full border font-semibold focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 text-xs p-2 bg-agricultural-light-green/30 text-agricultural-green border-agricultural-green/20 hover:bg-agricultural-light-green/50 cursor-pointer transition-colors">இயற்கை உரம் தயாரிக்கும் முறை சொல்லுங்கள்</div>
+                <div role="button" tabindex="0" data-question="வெண்டைக்காய் சாகுபடியில் நீர் மேலாண்மை எப்படி?" class="inline-flex items-center rounded-full border font-semibold focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 text-xs p-2 bg-agricultural-light-green/30 text-agricultural-green border-agricultural-green/20 hover:bg-agricultural-light-green/50 cursor-pointer transition-colors">வெண்டைக்காய் சாகுபடியில் நீர் மேலாண்மை எப்படி?</div>
+                <div role="button" tabindex="0" data-question="மண்ணில் உள்ள ஊட்டச்சத்து பற்றாக்குறையை எப்படி கண்டறியலாம்?" class="inline-flex items-center rounded-full border font-semibold focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 text-xs p-2 bg-agricultural-light-green/30 text-agricultural-green border-agricultural-green/20 hover:bg-agricultural-light-green/50 cursor-pointer transition-colors">மண்ணில் உள்ள ஊட்டச்சத்து பற்றாக்குறையை எப்படி கண்டறியலாம்?</div>
+                <div role="button" tabindex="0" data-question="வேளாண் இயந்திரங்கள் வாங்க மானியம் உள்ளதா?" class="inline-flex items-center rounded-full border font-semibold focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 text-xs p-2 bg-agricultural-light-green/30 text-agricultural-green border-agricultural-green/20 hover:bg-agricultural-light-green/50 cursor-pointer transition-colors">வேளாண் இயந்திரங்கள் வாங்க மானியம் உள்ளதா?</div>
+                <div role="button" tabindex="0" data-question="பயிர் பாதுகாப்பு காப்பீடு எப்படி பெறுவது?" class="inline-flex items-center rounded-full border font-semibold focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 text-xs p-2 bg-agricultural-light-green/30 text-agricultural-green border-agricultural-green/20 hover:bg-agricultural-light-green/50 cursor-pointer transition-colors">பயிர் பாதுகாப்பு காப்பீடு எப்படி பெறுவது?</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Visual Representation -->
+          <div class="space-y-6">
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-gradient-to-br from-agricultural-light-green/20 to-agricultural-sky/20 border-agricultural-green/20">
+              <div class="text-center space-y-4">
+                <img src="assets/voice-icon.jpg" alt="Voice Assistant Icon" class="w-24 h-24 mx-auto rounded-2xl shadow-lg" />
+                <h3 class="text-xl font-semibold text-foreground">AI உதவியாளர் தயார்!</h3>
+                <p class="text-muted-foreground">
+                  நவீன செயற்கை நுண்ணறிவு தொழில்நுட்பத்துடன்
+                  உங்கள் வேளாண் கேள்விகளுக்கு உடனடியாக பதிலளிக்கிறது.
+                </p>
+              </div>
+            </div>
+
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-card/50">
+              <h3 class="font-semibold mb-4 text-foreground">தொழில்நுட்ப அம்சங்கள்:</h3>
+              <ul class="space-y-2 text-sm text-muted-foreground">
+                <li class="flex items-center gap-2"><div class="w-2 h-2 bg-agricultural-green rounded-full"></div>தமிழ் குரல் அடையாளம்</li>
+                <li class="flex items-center gap-2"><div class="w-2 h-2 bg-agricultural-green rounded-full"></div>இயற்கை மொழி செயலாக்கம்</li>
+                <li class="flex items-center gap-2"><div class="w-2 h-2 bg-agricultural-green rounded-full"></div>உண்மை நேர தரவு ஆய்வு</li>
+                <li class="flex items-center gap-2"><div class="w-2 h-2 bg-agricultural-green rounded-full"></div>व्यक्तिगत सुझाव</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-gradient-to-br from-agricultural-light-green/10 to-background">
+      <div class="container mx-auto px-4">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+          <h2 class="text-3xl md:text-4xl font-bold text-foreground">
+            <span class="text-agricultural-green">வேளாண்மை</span> தகவல் மையம்
+          </h2>
+          <p class="text-xl text-muted-foreground leading-relaxed">
+            விவசாயத்தில் வெற்றி பெற தேவையான அனைத்து தகவல்களும் ஒரே இடத்தில்
+          </p>
+        </div>
+
+        <div data-tabs class="max-w-6xl mx-auto">
+          <div role="tablist" class="h-10 items-center justify-center rounded-md p-1 text-muted-foreground grid w-full grid-cols-2 md:grid-cols-4 bg-card/50">
+            <button type="button" role="tab" data-tab="crops" aria-selected="true" data-state="active" class="inline-flex items-center justify-center whitespace-nowrap rounded-sm px-3 py-1.5 text-sm font-medium ring-offset-background transition-all data-[state=active]:shadow-xs focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:bg-agricultural-green data-[state=active]:text-white"><svg class="w-4 h-4 mr-2" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M7 20h10"></path><path d="M10 20c5.5-2.5.8-6.4 3-10"></path><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"></path><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"></path></svg> பயிர்கள்</button>
+            <button type="button" role="tab" data-tab="fertilizers" aria-selected="false" data-state="inactive" class="inline-flex items-center justify-center whitespace-nowrap rounded-sm px-3 py-1.5 text-sm font-medium ring-offset-background transition-all data-[state=active]:shadow-xs focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:bg-agricultural-green data-[state=active]:text-white"><svg class="w-4 h-4 mr-2" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="m17 14 3 3.3a1 1 0 0 1-.7 1.7H4.7a1 1 0 0 1-.7-1.7L7 14h-.3a1 1 0 0 1-.7-1.7L9 9h-.2A1 1 0 0 1 8 7.3L12 3l4 4.3a1 1 0 0 1-.8 1.7H15l3 3.3a1 1 0 0 1-.7 1.7H17Z"></path><path d="M12 22v-3"></path></svg> உரங்கள்</button>
+            <button type="button" role="tab" data-tab="pest" aria-selected="false" data-state="inactive" class="inline-flex items-center justify-center whitespace-nowrap rounded-sm px-3 py-1.5 text-sm font-medium ring-offset-background transition-all data-[state=active]:shadow-xs focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:bg-agricultural-green data-[state=active]:text-white"><svg class="w-4 h-4 mr-2" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path></svg> பூச்சி கட்டுப்பாடு</button>
+            <button type="button" role="tab" data-tab="seasons" aria-selected="false" data-state="inactive" class="inline-flex items-center justify-center whitespace-nowrap rounded-sm px-3 py-1.5 text-sm font-medium ring-offset-background transition-all data-[state=active]:shadow-xs focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:bg-agricultural-green data-[state=active]:text-white"><svg class="w-4 h-4 mr-2" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg> பருவங்கள்</button>
+          </div>
+
+          <div role="tabpanel" data-tab-panel="crops" data-state="active"  class="ring-offset-background focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 mt-8"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-card/50 border-agricultural-green/20">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <h3 class="text-xl font-semibold text-agricultural-green">நெல்</h3>
+                  <svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M2 22 16 8"></path><path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"></path><path d="M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"></path><path d="M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"></path><path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z"></path><path d="M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z"></path><path d="M15.47 13.47 17 15l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z"></path><path d="M19.47 9.47 21 11l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L13 11l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z"></path></svg>
+                </div>
+                <div class="space-y-2 text-sm">
+                  <div class="flex justify-between"><span class="text-muted-foreground">பருவம்:</span><div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-secondary/80 bg-agricultural-light-green/30 text-agricultural-green">கார், ரபி</div></div>
+                  <div class="flex justify-between"><span class="text-muted-foreground">கால அளவு:</span><span class="text-foreground">120-150 நாட்கள்</span></div>
+                  <div class="flex justify-between"><span class="text-muted-foreground">நீர் தேவை:</span><span class="text-foreground">அதிக நீர் தேவை</span></div>
+                  <div class="flex justify-between"><span class="text-muted-foreground">மண் வகை:</span><span class="text-foreground">களிமண், வண்டல் மண்</span></div>
+                </div>
+                <div class="p-3 bg-agricultural-light-green/20 rounded-lg"><p class="text-xs text-agricultural-green font-medium">குறிப்பு:</p><p class="text-xs text-foreground mt-1">சரியான நீர் மட்டம் பராமரிக்க வேண்டும்</p></div>
+              </div>
+            </div>
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-card/50 border-agricultural-green/20">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <h3 class="text-xl font-semibold text-agricultural-green">தக்காளி</h3>
+                  <svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M2 22 16 8"></path><path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"></path><path d="M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"></path><path d="M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"></path><path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z"></path><path d="M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z"></path><path d="M15.47 13.47 17 15l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z"></path><path d="M19.47 9.47 21 11l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L13 11l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z"></path></svg>
+                </div>
+                <div class="space-y-2 text-sm">
+                  <div class="flex justify-between"><span class="text-muted-foreground">பருவம்:</span><div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-secondary/80 bg-agricultural-light-green/30 text-agricultural-green">ரபி, கோடைகாலம்</div></div>
+                  <div class="flex justify-between"><span class="text-muted-foreground">கால அளவு:</span><span class="text-foreground">90-120 நாட்கள்</span></div>
+                  <div class="flex justify-between"><span class="text-muted-foreground">நீர் தேவை:</span><span class="text-foreground">நடுத்தர நீர் தேவை</span></div>
+                  <div class="flex justify-between"><span class="text-muted-foreground">மண் வகை:</span><span class="text-foreground">வண்டல் களிமண்</span></div>
+                </div>
+                <div class="p-3 bg-agricultural-light-green/20 rounded-lg"><p class="text-xs text-agricultural-green font-medium">குறிப்பு:</p><p class="text-xs text-foreground mt-1">சரியான ஆதரவு மற்றும் கட்டுதல் அவசியம்</p></div>
+              </div>
+            </div>
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-card/50 border-agricultural-green/20">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <h3 class="text-xl font-semibold text-agricultural-green">வெங்காயம்</h3>
+                  <svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M2 22 16 8"></path><path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"></path><path d="M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"></path><path d="M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"></path><path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z"></path><path d="M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z"></path><path d="M15.47 13.47 17 15l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z"></path><path d="M19.47 9.47 21 11l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L13 11l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z"></path></svg>
+                </div>
+                <div class="space-y-2 text-sm">
+                  <div class="flex justify-between"><span class="text-muted-foreground">பருவம்:</span><div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent hover:bg-secondary/80 bg-agricultural-light-green/30 text-agricultural-green">ரபி</div></div>
+                  <div class="flex justify-between"><span class="text-muted-foreground">கால அளவு:</span><span class="text-foreground">120-150 நாட்கள்</span></div>
+                  <div class="flex justify-between"><span class="text-muted-foreground">நீர் தேவை:</span><span class="text-foreground">குறைந்த நீர் தேவை</span></div>
+                  <div class="flex justify-between"><span class="text-muted-foreground">மண் வகை:</span><span class="text-foreground">வண்டல் மண், களிமண்</span></div>
+                </div>
+                <div class="p-3 bg-agricultural-light-green/20 rounded-lg"><p class="text-xs text-agricultural-green font-medium">குறிப்பு:</p><p class="text-xs text-foreground mt-1">அறுவடைக்கு முன் நீர்ப்பாசனம் நிறுத்த வேண்டும்</p></div>
+              </div>
+            </div></div></div>
+
+          <div role="tabpanel" data-tab-panel="fertilizers" data-state="inactive" hidden class="ring-offset-background focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 mt-8"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-card/50 border-agricultural-green/20">
+              <div class="space-y-4">
+                <div class="flex items-center gap-2"><svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="m17 14 3 3.3a1 1 0 0 1-.7 1.7H4.7a1 1 0 0 1-.7-1.7L7 14h-.3a1 1 0 0 1-.7-1.7L9 9h-.2A1 1 0 0 1 8 7.3L12 3l4 4.3a1 1 0 0 1-.8 1.7H15l3 3.3a1 1 0 0 1-.7 1.7H17Z"></path><path d="M12 22v-3"></path></svg><h3 class="text-lg font-semibold text-agricultural-green">இயற்கை உரம்</h3></div>
+                <p class="text-sm text-muted-foreground">மாட்டு எரு, வேப்பம் புண்ணாக்கு, கம்போஸ்ட்</p>
+                <div class="p-3 bg-agricultural-light-green/20 rounded-lg"><p class="text-xs text-agricultural-green font-medium">நன்மைகள்:</p><p class="text-xs text-foreground mt-1">மண்ணின் வளத்தை அதிகரிக்கும், நீண்ட கால பலன்</p></div>
+              </div>
+            </div>
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-card/50 border-agricultural-green/20">
+              <div class="space-y-4">
+                <div class="flex items-center gap-2"><svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="m17 14 3 3.3a1 1 0 0 1-.7 1.7H4.7a1 1 0 0 1-.7-1.7L7 14h-.3a1 1 0 0 1-.7-1.7L9 9h-.2A1 1 0 0 1 8 7.3L12 3l4 4.3a1 1 0 0 1-.8 1.7H15l3 3.3a1 1 0 0 1-.7 1.7H17Z"></path><path d="M12 22v-3"></path></svg><h3 class="text-lg font-semibold text-agricultural-green">வேர்மி கம்போஸ்ட்</h3></div>
+                <p class="text-sm text-muted-foreground">மண்புழு எரு, சிறந்த ஊட்டச்சத்து</p>
+                <div class="p-3 bg-agricultural-light-green/20 rounded-lg"><p class="text-xs text-agricultural-green font-medium">நன்மைகள்:</p><p class="text-xs text-foreground mt-1">வேகமான வளர்ச்சி, நோய் எதிர்ப்பு சக்தி</p></div>
+              </div>
+            </div>
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-card/50 border-agricultural-green/20">
+              <div class="space-y-4">
+                <div class="flex items-center gap-2"><svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="m17 14 3 3.3a1 1 0 0 1-.7 1.7H4.7a1 1 0 0 1-.7-1.7L7 14h-.3a1 1 0 0 1-.7-1.7L9 9h-.2A1 1 0 0 1 8 7.3L12 3l4 4.3a1 1 0 0 1-.8 1.7H15l3 3.3a1 1 0 0 1-.7 1.7H17Z"></path><path d="M12 22v-3"></path></svg><h3 class="text-lg font-semibold text-agricultural-green">பசுந்துரம்</h3></div>
+                <p class="text-sm text-muted-foreground">கொளுக்கட்டை, சணல், கீரை வகைகள்</p>
+                <div class="p-3 bg-agricultural-light-green/20 rounded-lg"><p class="text-xs text-agricultural-green font-medium">நன்மைகள்:</p><p class="text-xs text-foreground mt-1">மண்ணின் கட்டமைப்பை மேம்படுத்தும்</p></div>
+              </div>
+            </div></div></div>
+
+          <div role="tabpanel" data-tab-panel="pest" data-state="inactive" hidden class="ring-offset-background focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 mt-8"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-card/50 border-agricultural-green/20">
+              <div class="space-y-4">
+                <div class="flex items-center gap-2"><svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path></svg><h3 class="text-lg font-semibold text-agricultural-green">இலைப்பேன்</h3></div>
+                <div><p class="text-xs text-muted-foreground font-medium">அறிகுறிகள்:</p><p class="text-sm text-foreground mt-1">இலைகள் சுருங்குதல், மஞ்சளாதல்</p></div>
+                <div class="p-3 bg-agricultural-light-green/20 rounded-lg"><p class="text-xs text-agricultural-green font-medium">சிகிச்சை:</p><p class="text-xs text-foreground mt-1">வேப்ப எண்ணெய் தெளிப்பு, இயற்கை பூச்சிக்கொல்லி</p></div>
+              </div>
+            </div>
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-card/50 border-agricultural-green/20">
+              <div class="space-y-4">
+                <div class="flex items-center gap-2"><svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path></svg><h3 class="text-lg font-semibold text-agricultural-green">தண்டு துளைப்பான்</h3></div>
+                <div><p class="text-xs text-muted-foreground font-medium">அறிகுறிகள்:</p><p class="text-sm text-foreground mt-1">தண்டில் துளைகள், செடி வாடுதல்</p></div>
+                <div class="p-3 bg-agricultural-light-green/20 rounded-lg"><p class="text-xs text-agricultural-green font-medium">சிகிச்சை:</p><p class="text-xs text-foreground mt-1">பெரோமோன் பொறிகள், ட்ரைக்கோகிரம்மா வெளியிடுதல்</p></div>
+              </div>
+            </div>
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-card/50 border-agricultural-green/20">
+              <div class="space-y-4">
+                <div class="flex items-center gap-2"><svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path></svg><h3 class="text-lg font-semibold text-agricultural-green">வேர் அழுகல்</h3></div>
+                <div><p class="text-xs text-muted-foreground font-medium">அறிகுறிகள்:</p><p class="text-sm text-foreground mt-1">வேர்கள் கருமையாதல், செடி இறப்பு</p></div>
+                <div class="p-3 bg-agricultural-light-green/20 rounded-lg"><p class="text-xs text-agricultural-green font-medium">சிகிச்சை:</p><p class="text-xs text-foreground mt-1">வடிகால் முறை, கோட்டை கட்டுதல்</p></div>
+              </div>
+            </div></div></div>
+
+          <div role="tabpanel" data-tab-panel="seasons" data-state="inactive" hidden class="ring-offset-background focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 mt-8"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-card/50 border-agricultural-green/20">
+              <div class="space-y-4">
+                <div class="flex items-center gap-2"><svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><h3 class="text-lg font-semibold text-agricultural-green">கார் பருவம்</h3></div>
+                <div class="space-y-2 text-sm">
+                  <div><span class="text-muted-foreground font-medium">காலம்: </span><span class="text-foreground">ஜூன் - செப்டம்பர்</span></div>
+                  <div><span class="text-muted-foreground font-medium">பயிர்கள்: </span><span class="text-foreground">நெல், கரும்பு, பருத்தி, கத்திரிக்காய்</span></div>
+                </div>
+                <div class="p-3 bg-agricultural-light-green/20 rounded-lg"><p class="text-xs text-agricultural-green font-medium">வானிலை:</p><p class="text-xs text-foreground mt-1">மழைக்காலம், அதிக ஈரப்பதம்</p></div>
+              </div>
+            </div>
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-card/50 border-agricultural-green/20">
+              <div class="space-y-4">
+                <div class="flex items-center gap-2"><svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><h3 class="text-lg font-semibold text-agricultural-green">ரபி பருவம்</h3></div>
+                <div class="space-y-2 text-sm">
+                  <div><span class="text-muted-foreground font-medium">காலம்: </span><span class="text-foreground">அக்டோபர் - மார்ச்</span></div>
+                  <div><span class="text-muted-foreground font-medium">பயிர்கள்: </span><span class="text-foreground">கோதுமை, வெங்காயம், தக்காளி, பட்டாணி</span></div>
+                </div>
+                <div class="p-3 bg-agricultural-light-green/20 rounded-lg"><p class="text-xs text-agricultural-green font-medium">வானிலை:</p><p class="text-xs text-foreground mt-1">குளிர்காலம், குறைந்த ஈரப்பதம்</p></div>
+              </div>
+            </div>
+            <div class="rounded-lg border text-card-foreground shadow-xs p-6 bg-card/50 border-agricultural-green/20">
+              <div class="space-y-4">
+                <div class="flex items-center gap-2"><svg class="w-6 h-6 text-agricultural-green" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><h3 class="text-lg font-semibold text-agricultural-green">கோடைக்கால பருவம்</h3></div>
+                <div class="space-y-2 text-sm">
+                  <div><span class="text-muted-foreground font-medium">காலம்: </span><span class="text-foreground">ஏப்ரல் - ஜூன்</span></div>
+                  <div><span class="text-muted-foreground font-medium">பயிர்கள்: </span><span class="text-foreground">வெண்டைக்காய், கத்திரி, மிளகாய்</span></div>
+                </div>
+                <div class="p-3 bg-agricultural-light-green/20 rounded-lg"><p class="text-xs text-agricultural-green font-medium">வானிலை:</p><p class="text-xs text-foreground mt-1">வெப்பம், குறைந்த மழை</p></div>
+              </div>
+            </div></div></div>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <div data-chat></div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
